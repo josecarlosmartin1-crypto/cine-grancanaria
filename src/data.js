@@ -908,7 +908,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "17:50",
+      "time": "19:50",
       "rating": 7.8,
       "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
       "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
@@ -919,18 +919,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "20:00",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-      "genres": [
-        "Fantasía",
-        "Comedia"
-      ]
-    },
-    {
-      "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "22:10",
+      "time": "22:00",
       "rating": 7.8,
       "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
       "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
@@ -1055,15 +1044,12 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Sanguine",
+      "title": "Subitus",
       "time": "21:00",
-      "rating": 5.4,
-      "poster": "https://image.tmdb.org/t/p/w342/dAOiih0oNEYWYGmBaXryakDtsDI.jpg",
-      "summary": "Margot, una joven residente en el servicio de urgencias más competitivo del país, tiene dificultades para desenvolverse en un entorno de gran presión. Cuando llegan varios pacientes de su misma edad con síntomas extraños, su propio cuerpo empieza a experimentar transformaciones alarmantes.",
-      "genres": [
-        "Ciencia ficción",
-        "Terror"
-      ]
+      "rating": 0,
+      "poster": null,
+      "summary": "",
+      "genres": []
     }
   ],
   "Ocine Premium Siete Palmas": [
@@ -1136,17 +1122,6 @@ export const MOVIE_DATA = {
     {
       "title": "Ahora Los Suegros Son Ellos",
       "time": "22:35",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ]
-    },
-    {
-      "title": "Ahora Los Suegros Son Ellos",
-      "time": "23:20",
       "rating": 7.1,
       "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
       "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
@@ -1376,16 +1351,6 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "La Otra Madre",
-      "time": "23:30",
-      "rating": 7.5,
-      "poster": "https://image.tmdb.org/t/p/w342/vsde9OnhjFMlJz8Wi6Z6drZ7GG5.jpg",
-      "summary": "Una joven llamada Bela entabla una relación con una entidad siniestra que habita en su casa y que guarda un parecido asombroso con su propia madre.",
-      "genres": [
-        "Terror"
-      ]
-    },
-    {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "time": "11:40",
       "rating": 7.3,
@@ -1436,18 +1401,6 @@ export const MOVIE_DATA = {
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "time": "21:10",
-      "rating": 7.3,
-      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "23:10",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
@@ -1588,4 +1541,4 @@ export const MOVIE_DATA = {
 };
 export const movieData = MOVIE_DATA;
 export const cinemas = Object.keys(MOVIE_DATA);
-export const LAST_UPDATED = "2026-11-28";
+export const LAST_UPDATED = "2026-11-29";
