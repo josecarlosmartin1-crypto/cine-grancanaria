@@ -1341,4 +1341,4 @@ export const MOVIE_DATA = {
 };
 export const movieData = MOVIE_DATA;
 export const cinemas = Object.keys(MOVIE_DATA);
-export const LAST_UPDATED = "2026-11-30";
+export const LAST_UPDATED = "2026-12-01";
