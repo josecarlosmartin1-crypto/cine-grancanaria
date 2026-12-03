@@ -3329,5 +3329,13 @@
     "poster": null,
     "summary": "",
     "genres": []
+  },
+  "Entre Fronteras": {
+    "rating": 5.1,
+    "poster": "https://image.tmdb.org/t/p/w342/rWyekw9Aqr4EeLlaK3Syt7Rd65j.jpg",
+    "summary": "En pleno colapso de la Unión Soviética, la familia Petrosyan se ve obligada a abandonar su hogar en Azerbaiyán debido a la persecución que sufre por sus raíces armenias. Ivan, Violetta y sus dos hijas buscan comenzar una nueva vida en Rusia, pero allí vuelven a enfrentarse al rechazo y la discriminación.  Cuando encuentran apoyo en una iglesia fundada por misioneros estadounidenses, descubren en la fe una esperanza capaz de sostenerlos frente a la adversidad. Sin embargo, la hostilidad que los rodea los empuja a emprender un nuevo camino en busca de refugio en Estados Unidos, con el anhelo de vivir en paz y ofrecer un futuro mejor a sus hijas.  Basada en una extraordinaria historia real, Entre Fronteras es un conmovedor drama sobre la persecución, el exilio y la fuerza de una familia que, incluso cuando lo ha perdido todo, encuentra en la fe la esperanza de un nuevo hogar.",
+    "genres": [
+      "Drama"
+    ]
   }
 }
