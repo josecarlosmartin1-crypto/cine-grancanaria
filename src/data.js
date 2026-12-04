@@ -897,63 +897,19 @@ export const MOVIE_DATA = {
   ],
   "Artesiete Las Terrazas": [
     {
-      "title": "La Bola Negra",
-      "time": "17:00",
-      "rating": 0.0,
-      "poster": "https://image.tmdb.org/t/p/w342/4omaYktw4VYkk5Tkq7rmUsWnQa5.jpg",
-      "summary": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+      "title": "Dune",
+      "time": "20:00",
+      "rating": 7.8,
+      "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "summary": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
       "genres": [
-        "Drama",
-        "Bélica"
-      ]
-    },
-    {
-      "title": "El Gato Con Sombrero",
-      "time": "17:00",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-      "summary": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
-      "genres": [
-        "Animación",
-        "Fantasía",
+        "Ciencia ficción",
         "Aventura"
       ]
     },
     {
-      "title": "Ruega Por Nosotras",
-      "time": "21:00",
-      "rating": 0.0,
-      "poster": "https://image.tmdb.org/t/p/w342/6CWXhVFfin3zh1LZ5HsWnzTXTPN.jpg",
-      "summary": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "19:00",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-      "genres": [
-        "Fantasía",
-        "Comedia"
-      ]
-    },
-    {
-      "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "21:15",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-      "genres": [
-        "Fantasía",
-        "Comedia"
-      ]
-    },
-    {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "18:40",
+      "time": "19:00",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
@@ -965,7 +921,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "20:30",
+      "time": "21:45",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
@@ -977,95 +933,138 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Ahora Los Suegros Son Ellos",
-      "time": "17:00",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ]
-    },
-    {
-      "title": "Ahora Los Suegros Son Ellos",
-      "time": "19:00",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ]
-    },
-    {
-      "title": "Entre Fronteras",
-      "time": "16:50",
-      "rating": 5.1,
-      "poster": "https://image.tmdb.org/t/p/w342/rWyekw9Aqr4EeLlaK3Syt7Rd65j.jpg",
-      "summary": "En pleno colapso de la Unión Soviética, la familia Petrosyan se ve obligada a abandonar su hogar en Azerbaiyán debido a la persecución que sufre por sus raíces armenias. Ivan, Violetta y sus dos hijas buscan comenzar una nueva vida en Rusia, pero allí vuelven a enfrentarse al rechazo y la discriminación.  Cuando encuentran apoyo en una iglesia fundada por misioneros estadounidenses, descubren en la fe una esperanza capaz de sostenerlos frente a la adversidad. Sin embargo, la hostilidad que los rodea los empuja a emprender un nuevo camino en busca de refugio en Estados Unidos, con el anhelo de vivir en paz y ofrecer un futuro mejor a sus hijas.  Basada en una extraordinaria historia real, Entre Fronteras es un conmovedor drama sobre la persecución, el exilio y la fuerza de una familia que, incluso cuando lo ha perdido todo, encuentra en la fe la esperanza de un nuevo hogar.",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "title": "Hechizo  Bienvenidos A Hexe",
-      "time": "17:00",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Hechizo  Bienvenidos A Hexe",
-      "time": "19:00",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Oro Sin Ley",
-      "time": "21:00",
-      "rating": 7.0,
-      "poster": "https://image.tmdb.org/t/p/w342/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-      "summary": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-      "genres": [
-        "Drama",
-        "Suspense"
-      ]
-    },
-    {
-      "title": "Sanguine",
       "time": "21:30",
-      "rating": 5.4,
-      "poster": "https://image.tmdb.org/t/p/w342/dAOiih0oNEYWYGmBaXryakDtsDI.jpg",
-      "summary": "Margot, una joven residente en el servicio de urgencias más competitivo del país, tiene dificultades para desenvolverse en un entorno de gran presión. Cuando llegan varios pacientes de su misma edad con síntomas extraños, su propio cuerpo empieza a experimentar transformaciones alarmantes.",
+      "rating": 7.1,
+      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
       "genres": [
-        "Ciencia ficción",
-        "Terror"
+        "Comedia",
+        "Romance"
+      ]
+    },
+    {
+      "title": "Hechizo  Bienvenidos A Hexe",
+      "time": "18:00",
+      "rating": 5.7,
+      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Familia"
+      ]
+    },
+    {
+      "title": "Hechizo  Bienvenidos A Hexe",
+      "time": "20:00",
+      "rating": 5.7,
+      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Familia"
+      ]
+    },
+    {
+      "title": "Burundanga",
+      "time": "18:00",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
+      "summary": "Berta descubre que está embarazada y no sabe qué hacer, porque duda del amor de su pareja, Manel. Aconsejada por su amiga Sílvia, decide administrarle burundanga, la “droga de la verdad”. Cuando le hace efecto, Manel confirma que está enamorado de ella, pero también confiesa algo mucho más inesperado: forma parte de un comando etarra.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ]
+    },
+    {
+      "title": "Burundanga",
+      "time": "20:00",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/dooIbNThUhVNzhZoIw1INzttev.jpg",
+      "summary": "Berta descubre que está embarazada y no sabe qué hacer, porque duda del amor de su pareja, Manel. Aconsejada por su amiga Sílvia, decide administrarle burundanga, la “droga de la verdad”. Cuando le hace efecto, Manel confirma que está enamorado de ella, pero también confiesa algo mucho más inesperado: forma parte de un comando etarra.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ]
+    },
+    {
+      "title": "Club Kid",
+      "time": "22:00",
+      "rating": 7.9,
+      "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+      "summary": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ]
+    },
+    {
+      "title": "Desposados",
+      "time": "18:10",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "summary": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+      "genres": [
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Desposados",
+      "time": "19:45",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "summary": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+      "genres": [
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Fatherland",
+      "time": "22:00",
+      "rating": 7.1,
+      "poster": "https://image.tmdb.org/t/p/w342/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+      "summary": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+      "genres": [
+        "Drama",
+        "Historia"
+      ]
+    },
+    {
+      "title": "Noche De Paz 2",
+      "time": "18:00",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Noche De Paz 2",
+      "time": "20:00",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Noche De Paz 2",
+      "time": "22:00",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "genres": [
+        "Acción",
+        "Comedia"
       ]
     }
   ],
   "Ocine Premium Siete Palmas": [
-    {
-      "title": "Ahora Los Suegros Son Ellos",
-      "time": "16:40",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ]
-    },
     {
       "title": "Ahora Los Suegros Son Ellos",
       "time": "18:15",
@@ -1079,7 +1078,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Ahora Los Suegros Son Ellos",
-      "time": "20:25",
+      "time": "20:20",
       "rating": 7.1,
       "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
       "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
@@ -1090,7 +1089,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Ahora Los Suegros Son Ellos",
-      "time": "21:15",
+      "time": "22:25",
       "rating": 7.1,
       "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
       "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
@@ -1100,41 +1099,59 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Ahora Los Suegros Son Ellos",
-      "time": "22:35",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "title": "Desposados",
+      "time": "16:15",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "summary": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
       "genres": [
-        "Comedia",
-        "Romance"
+        "Comedia"
       ]
     },
     {
-      "title": "Cómo Robar Un Banco",
-      "time": "22:15",
-      "rating": 6.4,
-      "poster": "https://image.tmdb.org/t/p/w342/xS35fgWgRdF2em5MGxg5WG9dPKd.jpg",
-      "summary": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
+      "title": "Desposados",
+      "time": "18:10",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "summary": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
       "genres": [
-        "Acción",
-        "Crimen",
-        "Suspense"
+        "Comedia"
       ]
     },
     {
-      "title": "El Director",
-      "time": "22:40",
-      "rating": 6.5,
-      "poster": "https://image.tmdb.org/t/p/w342/9FKhEtXhX2Omvc7kVcjvDYk8DWG.jpg",
-      "summary": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político.",
+      "title": "Desposados",
+      "time": "23:00",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "summary": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
       "genres": [
-        "Drama"
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Desposados",
+      "time": "23:20",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "summary": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+      "genres": [
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Dune: Parte Uno",
+      "time": "19:00",
+      "rating": 7.8,
+      "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "summary": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
       ]
     },
     {
       "title": "El Gato Con Sombrero",
-      "time": "16:50",
+      "time": "15:40",
       "rating": 7.1,
       "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
       "summary": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
@@ -1146,18 +1163,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "En El Corazón De La Bestia",
-      "time": "17:50",
-      "rating": 7.7,
-      "poster": "https://image.tmdb.org/t/p/w342/h9Ql2vsltCOuf44c28nInxjzL2m.jpg",
-      "summary": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentan intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska.",
-      "genres": [
-        "Aventura",
-        "Suspense"
-      ]
-    },
-    {
-      "title": "En El Corazón De La Bestia",
-      "time": "22:50",
+      "time": "22:20",
       "rating": 7.7,
       "poster": "https://image.tmdb.org/t/p/w342/h9Ql2vsltCOuf44c28nInxjzL2m.jpg",
       "summary": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentan intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska.",
@@ -1168,7 +1174,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "16:45",
+      "time": "20:00",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -1180,7 +1186,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "19:00",
+      "time": "16:40",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -1192,7 +1198,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "17:45",
+      "time": "19:10",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -1204,7 +1210,19 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "20:15",
+      "time": "16:00",
+      "rating": 5.7,
+      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Familia"
+      ]
+    },
+    {
+      "title": "Hechizo: Bienvenidos A Hexe",
+      "time": "18:30",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -1216,23 +1234,13 @@ export const MOVIE_DATA = {
     },
     {
       "title": "La Bola Negra",
-      "time": "19:15",
+      "time": "22:10",
       "rating": 0.0,
       "poster": "https://image.tmdb.org/t/p/w342/4omaYktw4VYkk5Tkq7rmUsWnQa5.jpg",
       "summary": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
       "genres": [
         "Drama",
         "Bélica"
-      ]
-    },
-    {
-      "title": "La Otra Madre",
-      "time": "22:45",
-      "rating": 7.5,
-      "poster": "https://image.tmdb.org/t/p/w342/vsde9OnhjFMlJz8Wi6Z6drZ7GG5.jpg",
-      "summary": "Una joven llamada Bela entabla una relación con una entidad siniestra que habita en su casa y que guarda un parecido asombroso con su propia madre.",
-      "genres": [
-        "Terror"
       ]
     },
     {
@@ -1261,18 +1269,6 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "21:10",
-      "rating": 7.3,
-      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "time": "20:05",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
@@ -1285,7 +1281,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "19:05",
+      "time": "21:15",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
@@ -1297,7 +1293,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "22:10",
+      "time": "23:10",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
@@ -1308,8 +1304,88 @@ export const MOVIE_DATA = {
       ]
     },
     {
+      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+      "time": "18:50",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+      "time": "22:00",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Noche De Paz 2",
+      "time": "15:45",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Noche De Paz 2",
+      "time": "18:05",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Noche De Paz 2",
+      "time": "21:20",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Noche De Paz 2",
+      "time": "23:30",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Ratones Al Ataque: Operación Navidad",
+      "time": "16:10",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg",
+      "summary": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse.",
+      "genres": [
+        "Familia",
+        "Animación",
+        "Comedia"
+      ]
+    },
+    {
       "title": "Ruega Por Nosotras",
-      "time": "19:55",
+      "time": "20:25",
       "rating": 0.0,
       "poster": "https://image.tmdb.org/t/p/w342/6CWXhVFfin3zh1LZ5HsWnzTXTPN.jpg",
       "summary": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
@@ -1319,7 +1395,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "18:05",
+      "time": "16:30",
       "rating": 7.8,
       "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
       "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
@@ -1330,7 +1406,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "20:30",
+      "time": "21:00",
       "rating": 7.8,
       "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
       "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
@@ -1338,9 +1414,21 @@ export const MOVIE_DATA = {
         "Fantasía",
         "Comedia"
       ]
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "time": "15:50",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/2OKQrD5Txku6o5JQmxXrUAGKrSt.jpg",
+      "summary": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
     }
   ]
 };
 export const movieData = MOVIE_DATA;
 export const cinemas = Object.keys(MOVIE_DATA);
-export const LAST_UPDATED = "2026-12-03";
+export const LAST_UPDATED = "2026-12-04";
