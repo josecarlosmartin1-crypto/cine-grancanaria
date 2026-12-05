@@ -3399,5 +3399,20 @@
       "Ciencia ficción",
       "Aventura"
     ]
+  },
+  "Dune: Parte Dos": {
+    "rating": 8.1,
+    "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+    "summary": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura"
+    ]
+  },
+  "Concierto De Navidad De André Rieu 2026: \"Let It Snow\"": {
+    "rating": 0,
+    "poster": null,
+    "summary": "Estas fiestas, celebra la época más maravillosa del año en la gran pantalla con el Concierto\nd e Navidad de André Rieu 2026: «Let It Snow». Este conmovedor y espectacular evento \nfestivo, repleto de clásicos navideños, valses encantadores y sorpresas mágicas, te sacará \nuna sonrisa mucho después del último bis. \nAcompañado por su mundialmente famosa Johann Strauss Orchestra, unos sopranos\n excepcionales y un potente coro masculino de 120 voces, André da vida al espíritu de la \nNavidad en un evento musical inolvidable. Rebosante de música, risas y alegría navideña, \neste concierto es perfecto para toda la familia.\nTanto si estás rodeado de nieve como si simplemente sueñas con ella, vive la magia de la\n Navidad en la gran pantalla junto a tus seres queridos. Pon el broche final a tu año con «Let\nIt Snow» ¡solo en los cines!",
+    "genres": []
   }
 }

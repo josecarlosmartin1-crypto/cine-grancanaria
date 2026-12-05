@@ -897,13 +897,25 @@ export const MOVIE_DATA = {
   ],
   "Artesiete Las Terrazas": [
     {
-      "title": "Dune",
+      "title": "Dune: Parte Dos",
       "time": "20:00",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "summary": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "rating": 8.1,
+      "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "summary": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "El Gato Con Sombrero",
+      "time": "16:00",
+      "rating": 7.1,
+      "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+      "summary": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
+      "genres": [
+        "Animación",
+        "Fantasía",
         "Aventura"
       ]
     },
@@ -1067,6 +1079,28 @@ export const MOVIE_DATA = {
   "Ocine Premium Siete Palmas": [
     {
       "title": "Ahora Los Suegros Son Ellos",
+      "time": "11:55",
+      "rating": 7.1,
+      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ]
+    },
+    {
+      "title": "Ahora Los Suegros Son Ellos",
+      "time": "14:00",
+      "rating": 7.1,
+      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ]
+    },
+    {
+      "title": "Ahora Los Suegros Son Ellos",
       "time": "18:15",
       "rating": 7.1,
       "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
@@ -1096,6 +1130,34 @@ export const MOVIE_DATA = {
       "genres": [
         "Comedia",
         "Romance"
+      ]
+    },
+    {
+      "title": "Concierto De Navidad De André Rieu 2026: \"Let It Snow\"",
+      "time": "12:00",
+      "rating": 0,
+      "poster": null,
+      "summary": "Estas fiestas, celebra la época más maravillosa del año en la gran pantalla con el Concierto\nd e Navidad de André Rieu 2026: «Let It Snow». Este conmovedor y espectacular evento \nfestivo, repleto de clásicos navideños, valses encantadores y sorpresas mágicas, te sacará \nuna sonrisa mucho después del último bis. \nAcompañado por su mundialmente famosa Johann Strauss Orchestra, unos sopranos\n excepcionales y un potente coro masculino de 120 voces, André da vida al espíritu de la \nNavidad en un evento musical inolvidable. Rebosante de música, risas y alegría navideña, \neste concierto es perfecto para toda la familia.\nTanto si estás rodeado de nieve como si simplemente sueñas con ella, vive la magia de la\n Navidad en la gran pantalla junto a tus seres queridos. Pon el broche final a tu año con «Let\nIt Snow» ¡solo en los cines!",
+      "genres": []
+    },
+    {
+      "title": "Desposados",
+      "time": "12:20",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "summary": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+      "genres": [
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Desposados",
+      "time": "14:00",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/yLVmxAX8qCjz9BMUWjEuqgfeMCn.jpg",
+      "summary": "Nos contará la historia de cuatro matrimonios en diferentes etapas de su relación. Cuando la Iglesia descubre que un impostor ha estado suplantando al sacerdote de una parroquia durante nueve años, los enlaces celebrados por él quedan anulados. Las parejas afectadas deberán, entonces, enfrentarse a una pregunta crucial: ¿Quieren volver a casarse con la misma persona… o aprovechar la ocasión para empezar de nuevo?",
+      "genres": [
+        "Comedia"
       ]
     },
     {
@@ -1139,13 +1201,25 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Dune: Parte Uno",
+      "title": "Dune: Parte Dos",
       "time": "19:00",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "summary": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "rating": 8.1,
+      "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "summary": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "El Gato Con Sombrero",
+      "time": "12:05",
+      "rating": 7.1,
+      "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+      "summary": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
+      "genres": [
+        "Animación",
+        "Fantasía",
         "Aventura"
       ]
     },
@@ -1175,6 +1249,30 @@ export const MOVIE_DATA = {
     {
       "title": "Hechizo: Bienvenidos A Hexe",
       "time": "20:00",
+      "rating": 5.7,
+      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Familia"
+      ]
+    },
+    {
+      "title": "Hechizo: Bienvenidos A Hexe",
+      "time": "11:50",
+      "rating": 5.7,
+      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Familia"
+      ]
+    },
+    {
+      "title": "Hechizo: Bienvenidos A Hexe",
+      "time": "14:15",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -1241,6 +1339,18 @@ export const MOVIE_DATA = {
       "genres": [
         "Drama",
         "Bélica"
+      ]
+    },
+    {
+      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+      "time": "12:15",
+      "rating": 7.3,
+      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
       ]
     },
     {
@@ -1329,6 +1439,17 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Noche De Paz 2",
+      "time": "11:40",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Noche De Paz 2",
       "time": "15:45",
       "rating": 6.6,
       "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
@@ -1395,6 +1516,28 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Scrooge Y Los Fantasmas De La Navidad",
+      "time": "11:45",
+      "rating": 7.8,
+      "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Scrooge Y Los Fantasmas De La Navidad",
+      "time": "14:10",
+      "rating": 7.8,
+      "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ]
+    },
+    {
+      "title": "Scrooge Y Los Fantasmas De La Navidad",
       "time": "16:30",
       "rating": 7.8,
       "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
@@ -1417,6 +1560,18 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Spider-Man: Brand New Day",
+      "time": "12:10",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/2OKQrD5Txku6o5JQmxXrUAGKrSt.jpg",
+      "summary": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
       "time": "15:50",
       "rating": 0.0,
       "poster": "https://image.tmdb.org/t/p/w342/2OKQrD5Txku6o5JQmxXrUAGKrSt.jpg",
@@ -1431,4 +1586,4 @@ export const MOVIE_DATA = {
 };
 export const movieData = MOVIE_DATA;
 export const cinemas = Object.keys(MOVIE_DATA);
-export const LAST_UPDATED = "2026-12-04";
+export const LAST_UPDATED = "2026-12-05";
