@@ -3414,5 +3414,55 @@
     "poster": null,
     "summary": "Estas fiestas, celebra la época más maravillosa del año en la gran pantalla con el Concierto\nd e Navidad de André Rieu 2026: «Let It Snow». Este conmovedor y espectacular evento \nfestivo, repleto de clásicos navideños, valses encantadores y sorpresas mágicas, te sacará \nuna sonrisa mucho después del último bis. \nAcompañado por su mundialmente famosa Johann Strauss Orchestra, unos sopranos\n excepcionales y un potente coro masculino de 120 voces, André da vida al espíritu de la \nNavidad en un evento musical inolvidable. Rebosante de música, risas y alegría navideña, \neste concierto es perfecto para toda la familia.\nTanto si estás rodeado de nieve como si simplemente sueñas con ella, vive la magia de la\n Navidad en la gran pantalla junto a tus seres queridos. Pon el broche final a tu año con «Let\nIt Snow» ¡solo en los cines!",
     "genres": []
+  },
+  "Cartas De Estado": {
+    "rating": 7.0,
+    "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
+    "summary": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
+    "genres": [
+      "Drama"
+    ]
+  },
+  "Charlie El Superperro": {
+    "rating": 6.2,
+    "poster": "https://image.tmdb.org/t/p/w342/4EQZV1gne05R8UT217BBu59WeJr.jpg",
+    "summary": "Charlie es un perro muy especial: curioso, optimista y con una sensibilidad única para entender a quienes le rodean. Aunque a simple vista parece un cachorro normal, Charlie tiene un don extraordinario que le permite vivir aventuras increíbles y cambiar la vida de los demás.",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Aventura"
+    ]
+  },
+  "Guru": {
+    "rating": 4.1,
+    "poster": "https://image.tmdb.org/t/p/w342/k0DzninBIULWq7z8wPrUvvWUE0e.jpg",
+    "summary": "El cómico Mike Myers interpreta a Pitka, un estadounidense que fue educado por gurús fuera de su país y que ahora vuelve con la misión de reunir a un jugador de hockey con su mujer (Meagan Good), que lo ha dejado por un atleta rival, Jacques Grande, a quien interpreta Justin Timberlake.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ]
+  },
+  "Hansel Y Gretel: Mision Bella Durmiente": {
+    "rating": 4.0,
+    "poster": "https://image.tmdb.org/t/p/w342/zkxuUmyKYirrtzhasEHYCRIEDOv.jpg",
+    "summary": "",
+    "genres": [
+      "Animación"
+    ]
+  },
+  "The Holiday  20 Aniversario": {
+    "rating": 0,
+    "poster": null,
+    "summary": "",
+    "genres": []
+  },
+  "The Holiday": {
+    "rating": 7.1,
+    "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+    "summary": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ]
   }
 }
