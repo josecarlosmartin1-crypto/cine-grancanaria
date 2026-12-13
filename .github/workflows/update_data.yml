@@ -2,8 +2,8 @@ name: Update Cinema Data
 on:
   schedule:
     - cron: '23 9 * * *'  # 10:23 AM Canarias (Primera batida - Todo)
-    - cron: '23 10 * * *' # 11:23 AM Canarias (Reintento 1 - Solo Ocine si falta)
-    - cron: '23 11 * * *' # 12:23 PM Canarias (Reintento 2 - Solo Ocine si falta)
+    - cron: '23 10 * * *' # 11:23 AM Canarias (Reintento 1 - Cines faltantes)
+    - cron: '23 11 * * *' # 12:23 PM Canarias (Reintento 2 - Cines faltantes)
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,9 +25,9 @@ jobs:
         if: github.event.schedule == '23 9 * * *' || github.event_name == 'workflow_dispatch'
         run: python scraper/main.py --force
         
-      - name: Conditional Retry (10:23 & 11:23 UTC)
+      - name: Conditional Retry for Missing Cinemas (10:23 & 11:23 UTC)
         if: github.event.schedule == '23 10 * * *' || github.event.schedule == '23 11 * * *'
-        run: python scraper/main.py --only-ocine
+        run: python scraper/main.py --retry-missing
 
       - name: Commit and push changes
         run: |

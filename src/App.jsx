@@ -1,8 +1,14 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { cinemas as defaultCinemas, movieData as defaultMovieData, LAST_UPDATED } from './data';
+import {
+    cinemas as defaultCinemas,
+    movieData as defaultMovieData,
+    CINEMA_UPDATED_AT as defaultCinemaUpdatedAt,
+    LAST_UPDATED
+} from './data';
 import './App.css';
 
-const CACHE_KEY = 'cine_gc_live_cache_v1';
+const LEGACY_CACHE_KEY = 'cine_gc_live_cache_v1';
+const CACHE_KEY = 'cine_gc_live_cache_v2';
 
 function getCanaryTodayIso() {
     const parts = new Intl.DateTimeFormat('en-CA', {
@@ -26,6 +32,59 @@ function formatDateEs(isoDate) {
         month: 'long'
     });
     return formatted.charAt(0).toUpperCase() + formatted.slice(1);
+}
+
+function formatTimeCanary(isoTimestamp) {
+    if (!isoTimestamp) return '';
+    const date = new Date(isoTimestamp);
+    if (Number.isNaN(date.getTime())) return '';
+    return date.toLocaleTimeString('es-ES', {
+        timeZone: 'Atlantic/Canary',
+        hour: '2-digit',
+        minute: '2-digit'
+    });
+}
+
+function buildEffectiveState(liveCache) {
+    const activeCinemas = [...defaultCinemas];
+    for (const key of Object.keys(liveCache?.movieData || {})) {
+        if (!activeCinemas.includes(key)) {
+            activeCinemas.push(key);
+        }
+    }
+
+    const activeMovieData = {};
+    const cinemaDates = {};
+    const cinemaFetchedAt = {};
+
+    for (const cinema of activeCinemas) {
+        const bundleSessions = Array.isArray(defaultMovieData?.[cinema]) ? defaultMovieData[cinema] : [];
+        const hasExplicitBundleDate =
+            defaultCinemaUpdatedAt && Object.prototype.hasOwnProperty.call(defaultCinemaUpdatedAt, cinema);
+        const bundleDate = hasExplicitBundleDate
+            ? (defaultCinemaUpdatedAt[cinema] || '')
+            : (bundleSessions.length > 0 ? (LAST_UPDATED || '') : '');
+
+        const cachedSessions = liveCache?.movieData?.[cinema];
+        const cachedDate = liveCache?.cinemaUpdatedAt?.[cinema] || '';
+        const useCache =
+            Array.isArray(cachedSessions) &&
+            cachedSessions.length > 0 &&
+            Boolean(cachedDate) &&
+            (!bundleDate || cachedDate >= bundleDate);
+
+        if (useCache) {
+            activeMovieData[cinema] = cachedSessions;
+            cinemaDates[cinema] = cachedDate;
+            cinemaFetchedAt[cinema] = liveCache?.cinemaFetchedAt?.[cinema] || '';
+        } else {
+            activeMovieData[cinema] = bundleSessions;
+            cinemaDates[cinema] = bundleSessions.length > 0 ? bundleDate : '';
+            cinemaFetchedAt[cinema] = '';
+        }
+    }
+
+    return { activeCinemas, activeMovieData, cinemaDates, cinemaFetchedAt };
 }
 
 const CINEMA_LINKS = {
@@ -138,15 +197,23 @@ const MovieCard = ({ movie, onShowSummary }) => {
 };
 
 function App() {
-    const todayIso = getCanaryTodayIso();
+    const [todayIso, setTodayIso] = useState(() => getCanaryTodayIso());
     const [selectedCinema, setSelectedCinema] = useState("Artesiete Las Terrazas");
     const [selectedMovieForSummary, setSelectedMovieForSummary] = useState(null);
-    const [liveData, setLiveData] = useState(() => {
+    const [liveCache, setLiveCache] = useState(() => {
         try {
+            localStorage.removeItem(LEGACY_CACHE_KEY);
             const raw = localStorage.getItem(CACHE_KEY);
             if (raw) {
                 const parsed = JSON.parse(raw);
-                if (parsed?.updatedAt === todayIso && parsed?.movieData) {
+                if (
+                    parsed &&
+                    typeof parsed === 'object' &&
+                    parsed.movieData &&
+                    typeof parsed.movieData === 'object' &&
+                    parsed.cinemaUpdatedAt &&
+                    typeof parsed.cinemaUpdatedAt === 'object'
+                ) {
                     return parsed;
                 }
             }
@@ -157,71 +224,148 @@ function App() {
     });
     const [isRefreshing, setIsRefreshing] = useState(false);
     const [refreshError, setRefreshError] = useState("");
+    const [partialFailedCinemas, setPartialFailedCinemas] = useState([]);
+
+    const lastAutoRefreshDateRef = useRef("");
+    const refreshInFlightRef = useRef(false);
 
     useEffect(() => {
-        if (liveData) {
+        if (liveCache) {
             try {
-                localStorage.setItem(CACHE_KEY, JSON.stringify(liveData));
+                localStorage.setItem(CACHE_KEY, JSON.stringify(liveCache));
             } catch {
                 // Ignorar si el almacenamiento está lleno
             }
         }
-    }, [liveData]);
+    }, [liveCache]);
 
-    const activeMovieData = liveData?.movieData || defaultMovieData;
-    const activeCinemas = Object.keys(activeMovieData).length > 0 ? Object.keys(activeMovieData) : defaultCinemas;
-    const activeDateIso = liveData?.updatedAt || LAST_UPDATED || todayIso;
-    const isOutdated = activeDateIso < todayIso;
-    const autoRefreshedRef = useRef(false);
+    useEffect(() => {
+        const syncToday = () => {
+            const current = getCanaryTodayIso();
+            setTodayIso((prev) => (prev === current ? prev : current));
+        };
+        const handleVisibility = () => {
+            if (document.visibilityState === 'visible') {
+                syncToday();
+            }
+        };
+        window.addEventListener('focus', syncToday);
+        document.addEventListener('visibilitychange', handleVisibility);
+        const timer = setInterval(syncToday, 60000);
+        return () => {
+            window.removeEventListener('focus', syncToday);
+            document.removeEventListener('visibilitychange', handleVisibility);
+            clearInterval(timer);
+        };
+    }, []);
+
+    const { activeCinemas, activeMovieData, cinemaDates, cinemaFetchedAt } = buildEffectiveState(liveCache);
+    const selectedCinemaDate = cinemaDates[selectedCinema] || "";
+    const selectedCinemaFetchedAt = cinemaFetchedAt[selectedCinema] || "";
+    const isSelectedOutdated = !selectedCinemaDate || selectedCinemaDate < todayIso;
+    const hasAnyOutdated = activeCinemas.some((c) => !cinemaDates[c] || cinemaDates[c] < todayIso);
+    const willAutoRefresh = hasAnyOutdated && lastAutoRefreshDateRef.current !== todayIso && !refreshError;
+    const hideOldMovies = isSelectedOutdated && (isRefreshing || willAutoRefresh);
 
     const handleRefresh = async () => {
-        if (isRefreshing) return;
+        if (refreshInFlightRef.current) return;
+        refreshInFlightRef.current = true;
         setIsRefreshing(true);
         setRefreshError("");
-        try {
-            const res = await fetch('/api/refresh');
-            if (!res.ok) throw new Error(`HTTP ${res.status}`);
-            const payload = await res.json();
-            if (!payload?.movieData) throw new Error("Respuesta inválida");
+        setPartialFailedCinemas([]);
 
-            // Conservamos los datos previos de un cine si la captura en vivo devolvió vacío
-            const merged = { ...activeMovieData };
+        try {
+            const res = await fetch('/api/refresh', { cache: 'no-store' });
+            let payload = null;
+            try {
+                payload = await res.json();
+            } catch {
+                payload = null;
+            }
+
+            if (!res.ok) {
+                throw new Error(payload?.error || `HTTP ${res.status}`);
+            }
+            if (!payload?.movieData || typeof payload.movieData !== 'object') {
+                throw new Error("Respuesta inválida");
+            }
+
+            const payloadDates = payload.cinemaUpdatedAt || {};
+            const fetchedAt = payload.fetchedAt || new Date().toISOString();
+            const updatedNames = [];
+            const failedNames = new Set(Array.isArray(payload.failedCinemas) ? payload.failedCinemas : []);
+
             for (const [cinema, sessions] of Object.entries(payload.movieData)) {
-                if (Array.isArray(sessions) && sessions.length > 0) {
-                    merged[cinema] = sessions;
+                const cinemaDate = payloadDates[cinema];
+                if (Array.isArray(sessions) && sessions.length > 0 && cinemaDate) {
+                    updatedNames.push(cinema);
+                    failedNames.delete(cinema);
+                } else {
+                    failedNames.add(cinema);
                 }
             }
-            setLiveData({
-                updatedAt: payload.updatedAt || todayIso,
-                movieData: merged
+
+            if (updatedNames.length === 0) {
+                throw new Error(payload?.error || "No se pudo obtener cartelera de hoy.");
+            }
+
+            setLiveCache((prev) => {
+                const nextMovieData = { ...(prev?.movieData || {}) };
+                const nextDates = { ...(prev?.cinemaUpdatedAt || {}) };
+                const nextFetchedAt = { ...(prev?.cinemaFetchedAt || {}) };
+
+                for (const cinema of updatedNames) {
+                    nextMovieData[cinema] = payload.movieData[cinema];
+                    nextDates[cinema] = payloadDates[cinema];
+                    nextFetchedAt[cinema] = fetchedAt;
+                }
+
+                return {
+                    movieData: nextMovieData,
+                    cinemaUpdatedAt: nextDates,
+                    cinemaFetchedAt: nextFetchedAt
+                };
             });
+
+            setPartialFailedCinemas([...failedNames]);
         } catch {
             setRefreshError("No se pudo actualizar ahora.");
         } finally {
+            refreshInFlightRef.current = false;
             setIsRefreshing(false);
         }
     };
 
     useEffect(() => {
-        if (isOutdated && !autoRefreshedRef.current) {
-            autoRefreshedRef.current = true;
+        if (hasAnyOutdated && lastAutoRefreshDateRef.current !== todayIso && !refreshInFlightRef.current) {
+            lastAutoRefreshDateRef.current = todayIso;
             handleRefresh();
         }
-    }, [isOutdated]);
+    }, [hasAnyOutdated, todayIso]);
 
     const movies = activeMovieData[selectedCinema] || [];
     const sortedMovies = [...movies].sort((a, b) => a.time.localeCompare(b.time));
-    const formattedDate = formatDateEs(activeDateIso);
+    const formattedDate = formatDateEs(selectedCinemaDate);
+    const fetchedTimeLabel = formatTimeCanary(selectedCinemaFetchedAt);
 
     return (
         <div className="app-container">
             <header>
                 <h1>Cine GC</h1>
                 <div className="date-refresh-row">
-                    <p className="date-label">
-                        Cartelera del {formattedDate}
-                        {isOutdated && <span className="outdated-badge">Desactualizada</span>}
-                    </p>
+                    {hideOldMovies ? (
+                        <p className="date-label">Actualizando cartelera de hoy...</p>
+                    ) : selectedCinemaDate ? (
+                        <p className="date-label">
+                            Cartelera del {formattedDate}
+                            {isSelectedOutdated && <span className="outdated-badge">Desactualizada</span>}
+                        </p>
+                    ) : (
+                        <p className="date-label">
+                            Cartelera sin fecha
+                            <span className="outdated-badge">Desactualizada</span>
+                        </p>
+                    )}
                     <button
                         type="button"
                         className="refresh-button"
@@ -233,28 +377,45 @@ function App() {
                         {isRefreshing ? " Actualizando..." : " Actualizar"}
                     </button>
                 </div>
-                {refreshError && <p className="refresh-error">{refreshError}</p>}
+                {!hideOldMovies && !isSelectedOutdated && fetchedTimeLabel && (
+                    <p className="updated-time">Actualizado hoy a las {fetchedTimeLabel}</p>
+                )}
+                {!hideOldMovies && refreshError && <p className="refresh-error">{refreshError}</p>}
+                {!hideOldMovies && !refreshError && partialFailedCinemas.includes(selectedCinema) && (
+                    <p className="refresh-error">
+                        No se pudo actualizar {selectedCinema} ahora. Mostrando la última cartelera disponible.
+                    </p>
+                )}
                 <p style={{ color: '#999', fontSize: '11px', marginTop: '4px' }}>Notas, Géneros y Sinopsis por TMDb</p>
             </header>
 
             <CinemaSelector selected={selectedCinema} onSelect={setSelectedCinema} cinemas={activeCinemas} />
 
             <div className="movie-list">
-                {sortedMovies.length > 0 ? (
+                {hideOldMovies ? (
+                    <div className="loading-state">
+                        <div className="loading-spinner" aria-hidden="true" />
+                        <p>Actualizando cartelera de hoy...</p>
+                    </div>
+                ) : sortedMovies.length > 0 ? (
                     sortedMovies.map((movie, index) => (
                         <MovieCard 
-                            key={index} 
+                            key={`${movie.title}-${movie.time}-${index}`} 
                             movie={movie} 
                             onShowSummary={setSelectedMovieForSummary} 
                         />
                     ))
                 ) : (
-                    <div className="empty-state">No hay películas programadas para hoy.</div>
+                    <div className="empty-state">
+                        {isSelectedOutdated
+                            ? "No hay cartelera disponible para este cine."
+                            : "No hay películas programadas para hoy."}
+                    </div>
                 )}
             </div>
 
             <Modal 
-                movie={selectedMovieForSummary} 
+                movie={hideOldMovies ? null : selectedMovieForSummary} 
                 onClose={() => setSelectedMovieForSummary(null)} 
             />
         </div>

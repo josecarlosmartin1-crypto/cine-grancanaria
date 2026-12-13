@@ -5,6 +5,10 @@ import os
 import sys
 import datetime
 import time
+try:
+    from zoneinfo import ZoneInfo
+except ImportError:
+    ZoneInfo = None
 from bs4 import BeautifulSoup
 
 # Forzamos encoding UTF-8 para consola en Windows si es necesario
@@ -17,6 +21,67 @@ TMDB_API_KEY = "f93979c3b2100a4a37b08d7c1228f32c"
 CACHE_FILE = "scraper/tmdb_cache.json"
 TMDB_CACHE = {} 
 GENRE_MAP = {} # ID -> Nombre
+DEFAULT_CINEMAS = [
+    "Cine Yelmo Vecindario",
+    "Cine Yelmo Las Arenas",
+    "Cine Yelmo Premium Alisios",
+    "Artesiete Las Terrazas",
+    "Ocine Premium Siete Palmas",
+]
+
+
+def get_canary_today():
+    """Devuelve la fecha actual en Atlantic/Canary (con fallback al reloj local)."""
+    if ZoneInfo is not None:
+        try:
+            return datetime.datetime.now(ZoneInfo("Atlantic/Canary")).date()
+        except Exception:
+            pass
+    return datetime.date.today()
+
+
+def extract_js_json(content, var_name):
+    """Extrae un objeto JSON asignado a `export const <var_name> = ...` en data.js."""
+    match = re.search(rf'export\s+const\s+{re.escape(var_name)}\s*=\s*', content)
+    if not match:
+        return None
+    try:
+        obj, _ = json.JSONDecoder().raw_decode(content, match.end())
+        return obj
+    except json.JSONDecodeError:
+        return None
+
+
+LIVE_REFRESH_URL = "https://cine-grancanaria.vercel.app/api/refresh"
+
+
+def fetch_live_refresh_fallback(today_str):
+    """Fallback para cines bloqueados en CI usando el endpoint en vivo de Vercel."""
+    print(f"  -> Consultando fallback en vivo ({LIVE_REFRESH_URL})...")
+    try:
+        scraper = cloudscraper.create_scraper()
+        res = scraper.get(LIVE_REFRESH_URL, headers={"Cache-Control": "no-cache"}, timeout=25)
+        if res.status_code != 200:
+            print(f"     Fallback HTTP {res.status_code}")
+            return {}, {}
+        payload = res.json()
+        if payload.get("updatedAt") != today_str:
+            print(f"     Fallback desfasado (updatedAt={payload.get('updatedAt')}, esperado={today_str})")
+            return {}, {}
+        movie_data = payload.get("movieData")
+        if not isinstance(movie_data, dict):
+            return {}, {}
+        cinema_updated = payload.get("cinemaUpdatedAt")
+        if not isinstance(cinema_updated, dict):
+            cinema_updated = {
+                k: today_str
+                for k, v in movie_data.items()
+                if isinstance(v, list) and len(v) > 0
+            }
+        return movie_data, cinema_updated
+    except Exception as e:
+        print(f"     Error consultando fallback: {e}")
+        return {}, {}
 
 def load_cache():
     """Carga la memoria histórica de TMDb desde el archivo JSON."""
@@ -98,7 +163,7 @@ def get_movie_tmdb_info(title, fallback_summary=""):
     TMDB_CACHE[clean_title] = fallback
     return fallback
 
-def scrape_yelmo_api():
+def scrape_yelmo_api(today):
     print("Obteniendo cartelera: Yelmo Cines...")
     base_url = "https://yelmocines.es"
     warmup_url = f"{base_url}/cartelera/las-palmas/las-arenas"
@@ -116,8 +181,7 @@ def scrape_yelmo_api():
     
     # 1. Preparar fechas de búsqueda (Yelmo usa "01 diciembre" / "23 noviembre")
     meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
-    now = datetime.date.today()
-    today_candidates = {f"{now.day:02d} {meses[now.month-1]}", f"{now.day} {meses[now.month-1]}"}
+    today_candidates = {f"{today.day:02d} {meses[today.month-1]}", f"{today.day} {meses[today.month-1]}"}
     
     try:
         # Visita previa para obtener cookies de sesión y evitar 403 Forbidden
@@ -132,35 +196,41 @@ def scrape_yelmo_api():
                 elif "Alisios" in name: target = "Cine Yelmo Premium Alisios"
                 if target:
                     dates = c.get("Dates", [])
-                    # Buscamos el objeto Date que coincida con hoy
-                    target_date_obj = next((d for d in dates if (d.get("ShowtimeDate") or "").strip().lower() in today_candidates), None)
+                    # Buscamos estrictamente el objeto Date que coincida con hoy
+                    target_date_obj = next(
+                        (
+                            d for d in dates
+                            if " ".join((d.get("ShowtimeDate") or "").split()).lower() in today_candidates
+                        ),
+                        None
+                    )
                     
-                    if not target_date_obj and dates:
-                        # Si no hay hoy (raro), tomamos el primero como fallback
-                        target_date_obj = dates[0]
+                    if not target_date_obj:
+                        available = [d.get("ShowtimeDate") for d in dates]
+                        print(f"  Aviso Yelmo ({target}): No hay cartelera confirmada para hoy ({sorted(today_candidates)}). Disponibles: {available}")
+                        continue
                     
-                    if target_date_obj:
-                        for m in target_date_obj.get("Movies", []):
-                            title = m.get("Title", "").title()
-                            info = get_movie_tmdb_info(title, m.get("Synopsis", ""))
-                            times = sorted(list(set([s.get("Time", "") for f in m.get("Formats", []) for s in f.get("Showtimes", []) if s.get("Time")])))
-                            for t in times:
-                                results[target].append({
-                                    "title": title, "time": t, "rating": info["rating"],
-                                    "poster": info["poster"], "summary": info["summary"], "genres": info["genres"]
-                                })
+                    for m in target_date_obj.get("Movies", []):
+                        title = m.get("Title", "").title()
+                        info = get_movie_tmdb_info(title, m.get("Synopsis", ""))
+                        times = sorted(list(set([s.get("Time", "") for f in m.get("Formats", []) for s in f.get("Showtimes", []) if s.get("Time")])))
+                        for t in times:
+                            results[target].append({
+                                "title": title, "time": t, "rating": info["rating"],
+                                "poster": info["poster"], "summary": info["summary"], "genres": info["genres"]
+                            })
         else:
             print(f"  Error Yelmo: Status {res.status_code}")
     except Exception as e: print(f"  Error Yelmo: {e}")
     return results
 
-def scrape_ocine_api():
+def scrape_ocine_api(today):
     print("Obteniendo cartelera: Ocine Siete Palmas...")
     base_api = "https://tickets.ocinepremium7palmas.es/api/v1"
     url_web = "https://tickets.ocinepremium7palmas.es/?nocap=1"
     scraper = cloudscraper.create_scraper()
     results = {"Ocine Premium Siete Palmas": []}
-    now_str = datetime.date.today().strftime("%Y-%m-%d")
+    now_str = today.strftime("%Y-%m-%d")
 
     try:
         headers = {
@@ -223,19 +293,14 @@ def scrape_ocine_api():
                     movie_entries.append((title, synopsis, s_date, ":".join(s_time.split(":")[:2])))
 
         sorted_dates = sorted(available_dates)
-        target_date = next((d for d in sorted_dates if d >= now_str), None)
-
-        if target_date:
-            if target_date != now_str:
-                print(f"  Aviso: Ocine no tiene sesiones para {now_str}. Usando fecha más cercana: {target_date}")
-            else:
-                print(f"  Ocine: Sesiones encontradas para hoy ({now_str})")
+        if now_str in available_dates:
+            print(f"  Ocine: Sesiones encontradas para hoy ({now_str})")
         else:
-            error_msg = f"ERROR: Ocine no tiene fechas futuras disponibles (Hoy: {now_str}, Encontradas: {sorted_dates})"
+            error_msg = f"ERROR: Ocine no tiene sesiones confirmadas para hoy ({now_str}). Encontradas: {sorted_dates}"
             print(f"  {error_msg}")
             with open("scraper/ocine_last_error.log", "w", encoding="utf-8") as f:
                 f.write(f"TIMESTAMP: {datetime.datetime.now().isoformat()}\n")
-                f.write("REASON: NO_FUTURE_DATES\n")
+                f.write("REASON: NO_TODAY_DATES\n")
                 f.write(f"AVAILABLE_DATES: {sorted_dates}\n")
             return results
 
@@ -243,7 +308,7 @@ def scrape_ocine_api():
         seen = set()
         info_cache = {}
         for title, synopsis, s_date, s_time in movie_entries:
-            if s_date != target_date:
+            if s_date != now_str:
                 continue
             key = (title, s_time)
             if key in seen:
@@ -268,11 +333,12 @@ def scrape_ocine_api():
             f.write(f"EXCEPTION: {str(e)}\n")
     return results
 
-def scrape_artesiete():
+def scrape_artesiete(today):
     print("Obteniendo cartelera: Artesiete Las Terrazas...")
     url = "https://terrazas.artesiete.es/Cine/1/ARTESIETE%20Las%20Terrazas/Total"
     scraper = cloudscraper.create_scraper()
     results = {"Artesiete Las Terrazas": []}
+    today_str = today.strftime("%d/%m")
     try:
         res = scraper.get(url, timeout=20)
         if res.status_code == 200:
@@ -299,13 +365,13 @@ def scrape_artesiete():
                         if card.find(string=re.compile(r'\d{2}/\d{2}/2\d{3}')):
                             continue
                             
-                        # 2. Localizar el ID de HOY (evitando IDs fijos/rotativos)
-                        today_str = datetime.date.today().strftime("%d/%m")
+                        # 2. Localizar el ID de HOY (sin fallback a id="0" para no mezclar otros días)
                         today_tab = card.select_one(f'a[mostrar*="/{today_str}"], a:-soup-contains("{today_str}")')
-                        
-                        target_id = "0" # Fallback
-                        if today_tab:
-                            target_id = today_tab.get('id', '0')
+                        if not today_tab:
+                            continue
+                        target_id = today_tab.get('id')
+                        if not target_id:
+                            continue
                         
                         # 3. ¿Tiene sesiones para ese ID?
                         day_div = card.find('div', id=target_id)
@@ -319,80 +385,163 @@ def scrape_artesiete():
                                         "title": clean_alt, "time": t, "rating": info["rating"],
                                         "poster": info["poster"], "summary": info["summary"], "genres": info["genres"]
                                     })
+        else:
+            print(f"  Error Artesiete: Status {res.status_code}")
     except Exception as e: print(f"  Error Artesiete: {e}")
     return results
 
 def main():
-    import sys
     only_ocine = "--only-ocine" in sys.argv
+    retry_missing = "--retry-missing" in sys.argv
     force = "--force" in sys.argv
 
-    # Intentamos leer los datos actuales para ver si ya están al día
+    today = get_canary_today()
+    today_str = today.strftime("%Y-%m-%d")
+
+    # Leemos los datos actuales y las fechas reales por cine
     existing_data = {}
+    existing_dates = {}
+    existing_last_updated = ""
+    has_per_cinema_dates = False
     try:
         if os.path.exists("src/data.js"):
             with open("src/data.js", "r", encoding="utf-8") as f:
                 content = f.read()
-                start = content.find('{')
-                end = content.rfind('}')
-                if start != -1 and end != -1:
-                    existing_data = json.loads(content[start:end+1])
+            parsed_movies = extract_js_json(content, "MOVIE_DATA")
+            if isinstance(parsed_movies, dict):
+                existing_data = parsed_movies
+            last_match = re.search(r'export\s+const\s+LAST_UPDATED\s*=\s*"(\d{4}-\d{2}-\d{2})"', content)
+            if last_match:
+                existing_last_updated = last_match.group(1)
+            parsed_dates = extract_js_json(content, "CINEMA_UPDATED_AT")
+            if isinstance(parsed_dates, dict):
+                existing_dates = parsed_dates
+                has_per_cinema_dates = True
     except Exception as e:
         print(f"  Aviso: No se pudo leer data.js actual: {e}")
 
+    ordered_keys = list(DEFAULT_CINEMAS)
+    for k in existing_data.keys():
+        if k not in ordered_keys:
+            ordered_keys.append(k)
+
+    all_data = {k: list(existing_data.get(k, [])) for k in ordered_keys}
+    cinema_dates = {}
+    for k in ordered_keys:
+        if k in existing_dates:
+            cinema_dates[k] = existing_dates[k] if all_data[k] else ""
+        elif all_data[k] and existing_last_updated and existing_last_updated < today_str:
+            cinema_dates[k] = existing_last_updated
+        else:
+            cinema_dates[k] = ""
+
+    yelmo_cinemas = [
+        "Cine Yelmo Vecindario",
+        "Cine Yelmo Las Arenas",
+        "Cine Yelmo Premium Alisios",
+    ]
+    artesiete_cinema = "Artesiete Las Terrazas"
+    ocine_cinema = "Ocine Premium Siete Palmas"
+
+    def needs_update(cinema_name):
+        return (not all_data.get(cinema_name)) or (cinema_dates.get(cinema_name) != today_str)
+
+    if retry_missing and not force:
+        run_yelmo = any(needs_update(c) for c in yelmo_cinemas)
+        run_artesiete = needs_update(artesiete_cinema)
+        run_ocine = needs_update(ocine_cinema)
+    elif only_ocine:
+        run_yelmo = False
+        run_artesiete = False
+        run_ocine = force or needs_update(ocine_cinema)
+    else:
+        run_yelmo = True
+        run_artesiete = True
+        run_ocine = True
+
+    if not (run_yelmo or run_artesiete or run_ocine) and has_per_cinema_dates:
+        print(f"Todos los cines ya tienen datos confirmados para hoy ({today_str}). Nada que actualizar.")
+        return
+
+    requested_cinemas = []
+    if run_yelmo:
+        requested_cinemas.extend(yelmo_cinemas)
+    if run_artesiete:
+        requested_cinemas.append(artesiete_cinema)
+    if run_ocine:
+        requested_cinemas.append(ocine_cinema)
+
     load_cache() # 1. Cargamos memoria histórica
     get_tmdb_genres() # 2. Cargamos catálogo de géneros
-    
-    all_data = existing_data if not force else {}
-    
-    # 3. Lógica selectiva de scrapers
-    if not only_ocine:
-        print("\n--- Actualización General ---")
-        for cinema_name, sessions in scrape_yelmo_api().items():
-            if sessions:
-                all_data[cinema_name] = sessions
-            elif existing_data.get(cinema_name):
-                all_data[cinema_name] = existing_data[cinema_name]
-                print(f"  {cinema_name}: Fallo en captura. Manteniendo datos previos.")
-            else:
-                all_data[cinema_name] = []
 
-        for cinema_name, sessions in scrape_artesiete().items():
+    updated_cinemas = []
+
+    def apply_results(scraped_dict):
+        for cinema_name, sessions in scraped_dict.items():
             if sessions:
                 all_data[cinema_name] = sessions
-            elif existing_data.get(cinema_name):
-                all_data[cinema_name] = existing_data[cinema_name]
-                print(f"  {cinema_name}: Fallo en captura. Manteniendo datos previos.")
+                cinema_dates[cinema_name] = today_str
+                updated_cinemas.append(cinema_name)
+                print(f"  {cinema_name}: Actualizado ({len(sessions)} sesiones de {today_str}).")
             else:
-                all_data[cinema_name] = []
-    
-    # Ocine siempre se intenta si: 
-    # a) Estamos en modo only_ocine
-    # b) Ocine está vacío o no existe en los datos actuales
-    # c) Es una ejecución general
-    ocine_key = "Ocine Premium Siete Palmas"
-    ocine_current = existing_data.get(ocine_key, [])
-    
-    if only_ocine or not ocine_current or force:
+                prev_date = cinema_dates.get(cinema_name) or "sin fecha"
+                if all_data.get(cinema_name):
+                    print(f"  {cinema_name}: Fallo o sin sesiones para hoy. Manteniendo datos previos ({prev_date}).")
+                else:
+                    all_data[cinema_name] = []
+                    cinema_dates[cinema_name] = ""
+                    print(f"  {cinema_name}: Sin sesiones capturadas y sin datos previos.")
+
+    # 3. Ejecución selectiva de scrapers
+    if run_yelmo or run_artesiete:
+        print("\n--- Actualización General ---")
+        if run_yelmo:
+            apply_results(scrape_yelmo_api(today))
+        if run_artesiete:
+            apply_results(scrape_artesiete(today))
+
+    if run_ocine:
         print("\n--- Actualización Ocine ---")
-        ocine_res = scrape_ocine_api()
-        # Solo actualizamos si Ocine ha devuelto algo válido hoy
-        if ocine_res.get(ocine_key):
-            all_data.update(ocine_res)
-            print(f"  Ocine: Actualizado con {len(ocine_res[ocine_key])} sesiones.")
-        elif ocine_current:
-            # BUG FIX: Si falla el scrape pero tenemos datos previos, los mantenemos
-            # en lugar de dejar que Ocine desaparezca del archivo.
-            all_data[ocine_key] = ocine_current
-            print("  Ocine: Fallo en captura. Manteniendo datos previos para no ocultar la pestaña.")
-        else:
-            print("  Ocine: No se han encontrado sesiones y no hay datos previos.")
+        apply_results(scrape_ocine_api(today))
+
+    failed_requested = [c for c in requested_cinemas if c not in updated_cinemas]
+    if failed_requested:
+        print("\n--- Fallback en vivo para cines bloqueados/fallidos ---")
+        fb_movies, fb_dates = fetch_live_refresh_fallback(today_str)
+        for cinema_name in failed_requested:
+            sessions = fb_movies.get(cinema_name)
+            if isinstance(sessions, list) and len(sessions) > 0 and fb_dates.get(cinema_name) == today_str:
+                all_data[cinema_name] = sessions
+                cinema_dates[cinema_name] = today_str
+                updated_cinemas.append(cinema_name)
+                print(f"  {cinema_name}: Recuperado vía /api/refresh ({len(sessions)} sesiones de {today_str}).")
+            else:
+                prev_date = cinema_dates.get(cinema_name) or "sin fecha"
+                print(f"  {cinema_name}: Sin recuperación en fallback. Manteniendo estado previo ({prev_date}).")
+
+    if not updated_cinemas and has_per_cinema_dates:
+        print("\nNingún cine obtuvo datos nuevos para hoy. No se modifica src/data.js.")
+        save_cache()
+        return
+
+    valid_dates = [
+        cinema_dates.get(c, "")
+        for c in all_data.keys()
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", cinema_dates.get(c, "") or "")
+    ]
+    if valid_dates:
+        overall_last_updated = min(valid_dates)
+    elif re.fullmatch(r"\d{4}-\d{2}-\d{2}", existing_last_updated or ""):
+        overall_last_updated = existing_last_updated
+    else:
+        overall_last_updated = ""
 
     # 4. Guardado final
     with open("src/data.js", "w", encoding="utf-8") as f:
         f.write(f"export const MOVIE_DATA = {json.dumps(all_data, indent=2, ensure_ascii=False)};\n")
+        f.write(f"export const CINEMA_UPDATED_AT = {json.dumps(cinema_dates, indent=2, ensure_ascii=False)};\n")
         f.write("export const movieData = MOVIE_DATA;\nexport const cinemas = Object.keys(MOVIE_DATA);\n")
-        f.write(f'export const LAST_UPDATED = "{datetime.date.today().strftime("%Y-%m-%d")}";\n')
+        f.write(f'export const LAST_UPDATED = "{overall_last_updated}";\n')
     
     save_cache() # 5. Guardamos la memoria actualizada
     print("\nActualizacion completada.")

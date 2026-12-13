@@ -27,16 +27,26 @@ function toTitleCase(str) {
         .replace(/(^|\s|[(-])(\S)/g, (_, p1, p2) => p1 + p2.toUpperCase());
 }
 
-async function fetchJson(url, options = {}, timeoutMs = 15000) {
+async function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
         const res = await fetch(url, { ...options, signal: controller.signal });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return await res.json();
+        return res;
     } finally {
         clearTimeout(timer);
     }
+}
+
+async function fetchJson(url, options = {}, timeoutMs = 8000) {
+    const res = await fetchWithTimeout(url, options, timeoutMs);
+    return await res.json();
+}
+
+async function fetchText(url, options = {}, timeoutMs = 8000) {
+    const res = await fetchWithTimeout(url, options, timeoutMs);
+    return await res.text();
 }
 
 async function createTmdbResolver() {
@@ -45,7 +55,7 @@ async function createTmdbResolver() {
         const gData = await fetchJson(
             `https://api.themoviedb.org/3/genre/movie/list?api_key=${TMDB_API_KEY}&language=es-ES`,
             {},
-            8000
+            5000
         );
         for (const g of gData.genres || []) {
             genreMap[g.id] = g.name;
@@ -63,7 +73,7 @@ async function createTmdbResolver() {
         const promise = (async () => {
             try {
                 const url = `https://api.themoviedb.org/3/search/movie?api_key=${TMDB_API_KEY}&query=${encodeURIComponent(cleanTitle)}&language=es-ES`;
-                const data = await fetchJson(url, {}, 8000);
+                const data = await fetchJson(url, {}, 5000);
                 const movie = (data.results || [])[0];
                 if (movie) {
                     const genres = (movie.genre_ids || [])
@@ -102,9 +112,9 @@ async function scrapeYelmo(today, resolveMovie) {
     ]);
 
     try {
-        const warmRes = await fetch(warmupUrl, {
+        const warmRes = await fetchWithTimeout(warmupUrl, {
             headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" }
-        });
+        }, 8000);
         const setCookies = typeof warmRes.headers.getSetCookie === "function"
             ? warmRes.headers.getSetCookie()
             : (warmRes.headers.get("set-cookie") ? [warmRes.headers.get("set-cookie")] : []);
@@ -125,7 +135,7 @@ async function scrapeYelmo(today, resolveMovie) {
                 ...(cookieHeader ? { Cookie: cookieHeader } : {})
             },
             body: JSON.stringify({ cityKey: "las-palmas" })
-        });
+        }, 8000);
 
         for (const c of data?.d?.Cinemas || []) {
             const name = c.Name || "";
@@ -136,7 +146,9 @@ async function scrapeYelmo(today, resolveMovie) {
             if (!target) continue;
 
             const dates = c.Dates || [];
-            const dateObj = dates.find((d) => todayCandidates.has((d.ShowtimeDate || "").trim().toLowerCase())) || dates[0];
+            const dateObj = dates.find((d) =>
+                todayCandidates.has((d.ShowtimeDate || "").replace(/\s+/g, " ").trim().toLowerCase())
+            );
             if (!dateObj) continue;
 
             const movies = dateObj.Movies || [];
@@ -227,14 +239,12 @@ async function scrapeOcine(today, resolveMovie) {
             }
         }
 
-        const sortedDates = [...availableDates].sort();
-        const targetDate = sortedDates.find((d) => d >= today.iso);
-        if (!targetDate) return results;
+        if (!availableDates.has(today.iso)) return results;
 
         const seen = new Set();
         const uniqueToday = [];
         for (const e of entries) {
-            if (e.sDate !== targetDate) continue;
+            if (e.sDate !== today.iso) continue;
             const key = `${e.title}|${e.sTime}`;
             if (seen.has(key)) continue;
             seen.add(key);
@@ -264,11 +274,9 @@ async function scrapeArtesiete(today, resolveMovie) {
     const todayStr = `${today.day2}/${today.month2}`;
 
     try {
-        const res = await fetch(url, {
+        const html = await fetchText(url, {
             headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" }
-        });
-        if (!res.ok) return results;
-        const html = await res.text();
+        }, 8000);
 
         // Dividimos por tarjetas principales usando los bloques con posters
         const blocks = html.split(/(?=<div[^>]*class="[^"]*\bgrid\b[^"]*")/i);
@@ -287,12 +295,14 @@ async function scrapeArtesiete(today, resolveMovie) {
             // Descartar venta anticipada
             if (/\d{2}\/\d{2}\/2\d{3}/.test(block)) continue;
 
-            // Localizar el ID del tab de hoy
+            // Localizar el ID del tab de hoy (sin fallback a "0" para no mezclar otros días)
             const escapedToday = todayStr.replace("/", "\\/");
             const tabMatch = block.match(new RegExp(`<a[^>]*id="([^"]+)"[^>]*mostrar="[^"]*\\/${escapedToday}[^"]*"`, "i"))
                 || block.match(new RegExp(`<a[^>]*mostrar="[^"]*\\/${escapedToday}[^"]*"[^>]*id="([^"]+)"`, "i"))
                 || block.match(new RegExp(`<a[^>]*id="([^"]+)"[^>]*>[^<]*${escapedToday}`, "i"));
-            const targetId = tabMatch ? tabMatch[1] : "0";
+            if (!tabMatch) continue;
+            const targetId = tabMatch[1];
+            if (!targetId) continue;
 
             const dayDivRegex = new RegExp(`<div[^>]*id="${targetId}"[^>]*>([\\s\\S]*?)<\\/div>`, "i");
             const dayDivMatch = block.match(dayDivRegex);
@@ -343,9 +353,36 @@ export default async function handler(req, res) {
             ...ocine
         };
 
-        res.setHeader("Cache-Control", "no-store, max-age=0");
+        const cinemaUpdatedAt = {};
+        const failedCinemas = [];
+        for (const [cinema, sessions] of Object.entries(movieData)) {
+            if (Array.isArray(sessions) && sessions.length > 0) {
+                cinemaUpdatedAt[cinema] = today.iso;
+            } else {
+                failedCinemas.push(cinema);
+            }
+        }
+
+        const fetchedAt = new Date().toISOString();
+        res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, max-age=0");
+
+        if (Object.keys(cinemaUpdatedAt).length === 0) {
+            res.status(502).json({
+                error: "No se pudo obtener cartelera de hoy para ningún cine.",
+                updatedAt: today.iso,
+                fetchedAt,
+                cinemaUpdatedAt,
+                failedCinemas,
+                movieData
+            });
+            return;
+        }
+
         res.status(200).json({
             updatedAt: today.iso,
+            fetchedAt,
+            cinemaUpdatedAt,
+            failedCinemas,
             movieData
         });
     } catch (err) {
