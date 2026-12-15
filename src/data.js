@@ -1,6 +1,28 @@
 export const MOVIE_DATA = {
   "Cine Yelmo Vecindario": [
     {
+      "title": "Dune: Parte Tres",
+      "time": "19:00",
+      "rating": 5.5,
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Dune: Parte Tres",
+      "time": "20:00",
+      "rating": 5.5,
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
       "title": "The Holiday (Vacaciones) (20 Aniversario)",
       "time": "18:30",
       "rating": 7.1,
@@ -112,19 +134,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "18:20",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "20:40",
+      "time": "17:40",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -226,7 +236,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Ahora Los Suegros Son Ellos",
-      "time": "18:00",
+      "time": "17:00",
       "rating": 7.1,
       "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
       "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
@@ -237,18 +247,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Ahora Los Suegros Son Ellos",
-      "time": "20:15",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ]
-    },
-    {
-      "title": "Ahora Los Suegros Son Ellos",
-      "time": "22:30",
+      "time": "22:15",
       "rating": 7.1,
       "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
       "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
@@ -282,6 +281,28 @@ export const MOVIE_DATA = {
     }
   ],
   "Cine Yelmo Las Arenas": [
+    {
+      "title": "Dune: Parte Tres",
+      "time": "19:00",
+      "rating": 5.5,
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Dune: Parte Tres",
+      "time": "19:45",
+      "rating": 5.5,
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
     {
       "title": "Charlie, El Superperro",
       "time": "18:00",
@@ -405,7 +426,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "18:10",
+      "time": "16:50",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -413,30 +434,6 @@ export const MOVIE_DATA = {
         "Animación",
         "Fantasía",
         "Familia"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "20:40",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "17:50",
-      "rating": 7.3,
-      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
       ]
     },
     {
@@ -465,18 +462,6 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "21:10",
-      "rating": 7.3,
-      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "time": "22:10",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
@@ -485,26 +470,6 @@ export const MOVIE_DATA = {
         "Ciencia ficción",
         "Acción",
         "Aventura"
-      ]
-    },
-    {
-      "title": "El Director",
-      "time": "16:50",
-      "rating": 6.5,
-      "poster": "https://image.tmdb.org/t/p/w342/9FKhEtXhX2Omvc7kVcjvDYk8DWG.jpg",
-      "summary": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político.",
-      "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "title": "El Director",
-      "time": "22:00",
-      "rating": 6.5,
-      "poster": "https://image.tmdb.org/t/p/w342/9FKhEtXhX2Omvc7kVcjvDYk8DWG.jpg",
-      "summary": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político.",
-      "genres": [
-        "Drama"
       ]
     },
     {
@@ -519,6 +484,16 @@ export const MOVIE_DATA = {
       ]
     },
     {
+      "title": "El Director",
+      "time": "22:00",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/9FKhEtXhX2Omvc7kVcjvDYk8DWG.jpg",
+      "summary": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político.",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
       "title": "Scrooge Y Los Fantasmas De La Navidad",
       "time": "17:10",
       "rating": 7.8,
@@ -527,6 +502,16 @@ export const MOVIE_DATA = {
       "genres": [
         "Fantasía",
         "Comedia"
+      ]
+    },
+    {
+      "title": "Ruega Por Nosotras",
+      "time": "16:45",
+      "rating": 0.0,
+      "poster": "https://image.tmdb.org/t/p/w342/6CWXhVFfin3zh1LZ5HsWnzTXTPN.jpg",
+      "summary": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+      "genres": [
+        "Drama"
       ]
     },
     {
@@ -610,6 +595,28 @@ export const MOVIE_DATA = {
   ],
   "Cine Yelmo Premium Alisios": [
     {
+      "title": "Dune: Parte Tres",
+      "time": "19:30",
+      "rating": 5.5,
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Dune: Parte Tres",
+      "time": "20:30",
+      "rating": 5.5,
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
       "title": "The Holiday (Vacaciones) (20 Aniversario)",
       "time": "19:25",
       "rating": 7.1,
@@ -687,31 +694,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "18:10",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
       "time": "18:30",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "20:25",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -753,7 +736,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "17:15",
+      "time": "18:40",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
@@ -765,31 +748,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "18:25",
-      "rating": 7.3,
-      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "20:35",
-      "rating": 7.3,
-      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "21:45",
+      "time": "21:50",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
@@ -866,25 +825,13 @@ export const MOVIE_DATA = {
     },
     {
       "title": "La Bola Negra",
-      "time": "17:00",
+      "time": "17:05",
       "rating": 0.0,
       "poster": "https://image.tmdb.org/t/p/w342/4omaYktw4VYkk5Tkq7rmUsWnQa5.jpg",
       "summary": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
       "genres": [
         "Drama",
         "Bélica"
-      ]
-    },
-    {
-      "title": "La Odisea",
-      "time": "20:05",
-      "rating": 0.0,
-      "poster": "https://image.tmdb.org/t/p/w342/bheY17L6wtB0SdJn6EYyh1X5iry.jpg",
-      "summary": "Una epopeya mitológica que sigue la historia de Odiseo y su largo viaje a casa, de 10 años de duración, tras la guerra de Troya.",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Fantasía"
       ]
     }
   ],
@@ -937,18 +884,6 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "18:45",
-      "rating": 7.3,
-      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "time": "20:30",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
@@ -971,31 +906,8 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Ahora Los Suegros Son Ellos",
-      "time": "21:00",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ]
-    },
-    {
       "title": "Hechizo  Bienvenidos A Hexe",
-      "time": "17:00",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Hechizo  Bienvenidos A Hexe",
-      "time": "19:00",
+      "time": "16:50",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -1039,7 +951,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Noche De Paz 2",
-      "time": "21:30",
+      "time": "21:15",
       "rating": 6.6,
       "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
       "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
@@ -1062,7 +974,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Cartas De Estado",
-      "time": "18:45",
+      "time": "18:50",
       "rating": 7.0,
       "poster": "https://image.tmdb.org/t/p/w342/r7bPLdUvv1q8NPz4Ddl6gINi0wk.jpg",
       "summary": "Una reconocida actriz de teatro y su pareja, dramaturgo y profesor universitario, disfrutan de una vida acomodada en Ankara junto a su hija adolescente. Pero el estreno de una de sus obras los convierte en objetivo del Estado turco y desencadena una persecución que amenaza con arrebatárselo todo. Obligados a abandonar su vida y empezar de nuevo, tendrán que enfrentarse a una presión cada vez mayor que pondrá a prueba sus convicciones, su relación y el futuro de su familia.",
@@ -1084,7 +996,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Guru",
-      "time": "21:00",
+      "time": "17:30",
       "rating": 4.1,
       "poster": "https://image.tmdb.org/t/p/w342/k0DzninBIULWq7z8wPrUvvWUE0e.jpg",
       "summary": "El cómico Mike Myers interpreta a Pitka, un estadounidense que fue educado por gurús fuera de su país y que ahora vuelve con la misión de reunir a un jugador de hockey con su mujer (Meagan Good), que lo ha dejado por un atleta rival, Jacques Grande, a quien interpreta Justin Timberlake.",
@@ -1095,7 +1007,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Hansel Y Gretel: Mision Bella Durmiente",
-      "time": "17:00",
+      "time": "16:50",
       "rating": 4.0,
       "poster": "https://image.tmdb.org/t/p/w342/zkxuUmyKYirrtzhasEHYCRIEDOv.jpg",
       "summary": "",
@@ -1185,8 +1097,30 @@ export const MOVIE_DATA = {
       ]
     },
     {
+      "title": "Dune Parte Tres",
+      "time": "19:00",
+      "rating": 5.4,
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Dune Parte Tres",
+      "time": "19:15",
+      "rating": 5.4,
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
       "title": "En El Corazón De La Bestia",
-      "time": "21:30",
+      "time": "22:25",
       "rating": 7.7,
       "poster": "https://image.tmdb.org/t/p/w342/h9Ql2vsltCOuf44c28nInxjzL2m.jpg",
       "summary": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentan intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska.",
@@ -1198,18 +1132,6 @@ export const MOVIE_DATA = {
     {
       "title": "Hechizo: Bienvenidos A Hexe",
       "time": "16:40",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "19:00",
       "rating": 5.7,
       "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
       "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
@@ -1316,7 +1238,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Noche De Paz 2",
-      "time": "21:15",
+      "time": "22:10",
       "rating": 6.6,
       "poster": "https://image.tmdb.org/t/p/w342/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
       "summary": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
@@ -1346,17 +1268,6 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "19:10",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-      "genres": [
-        "Fantasía",
-        "Comedia"
-      ]
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "time": "22:00",
       "rating": 0.0,
@@ -1382,12 +1293,12 @@ export const MOVIE_DATA = {
   ]
 };
 export const CINEMA_UPDATED_AT = {
-  "Cine Yelmo Vecindario": "2026-12-14",
-  "Cine Yelmo Las Arenas": "2026-12-14",
-  "Cine Yelmo Premium Alisios": "2026-12-14",
-  "Artesiete Las Terrazas": "2026-12-14",
-  "Ocine Premium Siete Palmas": "2026-12-14"
+  "Cine Yelmo Vecindario": "2026-12-15",
+  "Cine Yelmo Las Arenas": "2026-12-15",
+  "Cine Yelmo Premium Alisios": "2026-12-15",
+  "Artesiete Las Terrazas": "2026-12-15",
+  "Ocine Premium Siete Palmas": "2026-12-15"
 };
 export const movieData = MOVIE_DATA;
 export const cinemas = Object.keys(MOVIE_DATA);
-export const LAST_UPDATED = "2026-12-14";
+export const LAST_UPDATED = "2026-12-15";

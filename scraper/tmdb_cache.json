@@ -3484,5 +3484,23 @@
       "Acción",
       "Aventura"
     ]
+  },
+  "Dune: Parte Tres": {
+    "rating": 5.5,
+    "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+    "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura"
+    ]
+  },
+  "Dune Parte Tres": {
+    "rating": 5.4,
+    "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+    "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura"
+    ]
   }
 }
