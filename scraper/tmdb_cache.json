@@ -3502,5 +3502,15 @@
       "Ciencia ficción",
       "Aventura"
     ]
+  },
+  "Vengadores: Doomsday": {
+    "rating": 6.8,
+    "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+    "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ]
   }
 }
