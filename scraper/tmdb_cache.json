@@ -3512,5 +3512,24 @@
       "Acción",
       "Aventura"
     ]
+  },
+  "Desmadre En La Granja": {
+    "rating": 6.2,
+    "poster": "https://image.tmdb.org/t/p/w342/aFsH3TwArSmd0riZUD3JfpV1Rnx.jpg",
+    "summary": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Drama"
+    ]
+  },
+  "Dune - Parte Tres": {
+    "rating": 7.2,
+    "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+    "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura"
+    ]
   }
 }
