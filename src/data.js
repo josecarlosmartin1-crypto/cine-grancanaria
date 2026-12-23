@@ -279,8 +279,80 @@ export const MOVIE_DATA = {
   ],
   "Cine Yelmo Las Arenas": [
     {
-      "title": "Vengadores: Doomsday (infinity Vision)",
-      "time": "16:10",
+      "title": "Vengadores: Doomsday",
+      "time": "16:45",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "time": "17:00",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "time": "18:00",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "time": "19:10",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "time": "20:15",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "time": "20:30",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "time": "22:20",
       "rating": 6.6,
       "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -352,7 +424,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Vengadores: Doomsday (infinity Vision)",
-      "time": "22:20",
+      "time": "22:10",
       "rating": 6.6,
       "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -365,78 +437,6 @@ export const MOVIE_DATA = {
     {
       "title": "Vengadores: Doomsday (infinity Vision)",
       "time": "22:35",
-      "rating": 6.6,
-      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "16:45",
-      "rating": 6.6,
-      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "17:00",
-      "rating": 6.6,
-      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "19:10",
-      "rating": 6.6,
-      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "20:15",
-      "rating": 6.6,
-      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "20:30",
-      "rating": 6.6,
-      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "22:20",
       "rating": 6.6,
       "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -531,17 +531,6 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Club Kid",
-      "time": "18:00",
-      "rating": 8,
-      "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-      "summary": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ]
-    },
-    {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "time": "17:30",
       "rating": 7.6,
@@ -618,6 +607,18 @@ export const MOVIE_DATA = {
     {
       "title": "Vengadores: Doomsday",
       "time": "20:30",
+      "rating": 6.6,
+      "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
+      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "time": "21:00",
       "rating": 6.6,
       "poster": "https://image.tmdb.org/t/p/w342/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -818,24 +819,12 @@ export const MOVIE_DATA = {
         "Aventura",
         "Fantasía"
       ]
-    },
-    {
-      "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "21:00",
-      "rating": 7.6,
-      "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-      "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
     }
   ],
   "Artesiete Las Terrazas": [
     {
       "title": "Scrooge Y Los Fantasmas De La Navidad",
-      "time": "22:15",
+      "time": "21:00",
       "rating": 7.8,
       "poster": "https://image.tmdb.org/t/p/w342/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
       "summary": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
@@ -846,7 +835,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-      "time": "19:30",
+      "time": "18:00",
       "rating": 7.3,
       "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
@@ -857,31 +846,8 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Ahora Los Suegros Son Ellos",
-      "time": "17:00",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ]
-    },
-    {
       "title": "Vengadores: Doomsday",
-      "time": "17:00",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "17:45",
+      "time": "16:50",
       "rating": 6.8,
       "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -905,7 +871,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Vengadores: Doomsday",
-      "time": "18:40",
+      "time": "19:10",
       "rating": 6.8,
       "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -917,7 +883,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Vengadores: Doomsday",
-      "time": "19:00",
+      "time": "19:50",
       "rating": 6.8,
       "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -953,7 +919,19 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Vengadores: Doomsday",
-      "time": "21:45",
+      "time": "22:20",
+      "rating": 6.8,
+      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Vengadores: Doomsday",
+      "time": "23:00",
       "rating": 6.8,
       "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -965,7 +943,7 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Desmadre En La Granja",
-      "time": "17:30",
+      "time": "18:00",
       "rating": 6.2,
       "poster": "https://image.tmdb.org/t/p/w342/aFsH3TwArSmd0riZUD3JfpV1Rnx.jpg",
       "summary": "Un grupo de animales se rebelan contra sus dueños y toman el poder de la granja. Nueva adaptación del clásico de George Orwell.",
@@ -977,7 +955,18 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Dune - Parte Tres",
-      "time": "18:40",
+      "time": "17:00",
+      "rating": 7.2,
+      "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Dune - Parte Tres",
+      "time": "18:00",
       "rating": 7.2,
       "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
       "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
@@ -999,7 +988,40 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Dune - Parte Tres",
-      "time": "21:45",
+      "time": "20:15",
+      "rating": 7.2,
+      "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Dune - Parte Tres",
+      "time": "21:00",
+      "rating": 7.2,
+      "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Dune - Parte Tres",
+      "time": "22:00",
+      "rating": 7.2,
+      "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ]
+    },
+    {
+      "title": "Dune - Parte Tres",
+      "time": "23:10",
       "rating": 7.2,
       "poster": "https://image.tmdb.org/t/p/w342/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
       "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
@@ -1268,12 +1290,12 @@ export const MOVIE_DATA = {
   ]
 };
 export const CINEMA_UPDATED_AT = {
-  "Cine Yelmo Vecindario": "2026-12-22",
-  "Cine Yelmo Las Arenas": "2026-12-22",
-  "Cine Yelmo Premium Alisios": "2026-12-22",
-  "Artesiete Las Terrazas": "2026-12-22",
-  "Ocine Premium Siete Palmas": "2026-12-22"
+  "Cine Yelmo Vecindario": "2026-12-23",
+  "Cine Yelmo Las Arenas": "2026-12-23",
+  "Cine Yelmo Premium Alisios": "2026-12-23",
+  "Artesiete Las Terrazas": "2026-12-23",
+  "Ocine Premium Siete Palmas": "2026-12-23"
 };
 export const movieData = MOVIE_DATA;
 export const cinemas = Object.keys(MOVIE_DATA);
-export const LAST_UPDATED = "2026-12-22";
+export const LAST_UPDATED = "2026-12-23";
