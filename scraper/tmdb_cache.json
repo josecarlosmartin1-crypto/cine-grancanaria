@@ -3531,5 +3531,43 @@
       "Ciencia ficción",
       "Aventura"
     ]
+  },
+  "Jumanji: Mundo Abierto": {
+    "rating": 7.8,
+    "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+    "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ]
+  },
+  "Año Cero: El Nacimiento De Cristo": {
+    "rating": 7.8,
+    "poster": "https://image.tmdb.org/t/p/w342/lvjc7XyWjtoQS5voetpbJc5SDWq.jpg",
+    "summary": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ]
+  },
+  "Jumanji Mundo Abierto": {
+    "rating": 8.1,
+    "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+    "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ]
+  },
+  "Año Cero El Nacimiento De Cristo": {
+    "rating": 7.8,
+    "poster": "https://image.tmdb.org/t/p/w342/lvjc7XyWjtoQS5voetpbJc5SDWq.jpg",
+    "summary": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ]
   }
 }
