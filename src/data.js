@@ -3,7 +3,7 @@ export const MOVIE_DATA = {
     {
       "title": "Año Cero: El Nacimiento De Cristo",
       "time": "20:20",
-      "rating": 7.8,
+      "rating": 7.7,
       "poster": "https://image.tmdb.org/t/p/w342/lvjc7XyWjtoQS5voetpbJc5SDWq.jpg",
       "summary": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
       "genres": [
@@ -13,32 +13,8 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Jumanji: Mundo Abierto",
-      "time": "18:15",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ]
-    },
-    {
-      "title": "Jumanji: Mundo Abierto",
-      "time": "19:40",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ]
-    },
-    {
-      "title": "Jumanji: Mundo Abierto",
       "time": "20:45",
-      "rating": 7.8,
+      "rating": 6.9,
       "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
       "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
       "genres": [
@@ -50,7 +26,7 @@ export const MOVIE_DATA = {
     {
       "title": "Jumanji: Mundo Abierto",
       "time": "22:30",
-      "rating": 7.8,
+      "rating": 6.9,
       "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
       "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
       "genres": [
@@ -61,45 +37,9 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Vengadores: Doomsday",
-      "time": "17:10",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "17:50",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "19:20",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
       "time": "20:15",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -110,8 +50,8 @@ export const MOVIE_DATA = {
     {
       "title": "Vengadores: Doomsday",
       "time": "21:00",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -122,8 +62,8 @@ export const MOVIE_DATA = {
     {
       "title": "Vengadores: Doomsday",
       "time": "22:45",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -132,100 +72,45 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
-      "time": "18:25",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
+      "title": "Vengadores: Doomsday (infinity Vision)",
       "time": "21:45",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
         "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Dune: Parte Tres",
-      "time": "17:15",
-      "rating": 5.5,
-      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Dune: Parte Tres",
-      "time": "17:30",
-      "rating": 5.5,
-      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Dune: Parte Tres",
-      "time": "19:10",
-      "rating": 5.5,
-      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
         "Aventura"
       ]
     },
     {
       "title": "Dune: Parte Tres",
       "time": "20:40",
-      "rating": 5.5,
+      "rating": 7.4,
       "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
       "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
-        "Aventura"
+        "Drama",
+        "Acción"
       ]
     },
     {
       "title": "Dune: Parte Tres",
       "time": "22:20",
-      "rating": 5.5,
+      "rating": 7.4,
       "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
       "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "18:05",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
+        "Drama",
+        "Acción"
       ]
     },
     {
       "title": "Puedes Verlo Todo",
       "time": "20:25",
-      "rating": 8.6,
+      "rating": 8.2,
       "poster": "https://image.tmdb.org/t/p/w342/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
       "summary": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
       "genres": [
@@ -235,8 +120,8 @@ export const MOVIE_DATA = {
     {
       "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "time": "22:40",
-      "rating": 7.3,
-      "poster": "https://image.tmdb.org/t/p/w342/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "rating": 7.6,
+      "poster": "https://image.tmdb.org/t/p/w342/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
       "summary": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "genres": [
         "Ciencia ficción",
@@ -249,7 +134,7 @@ export const MOVIE_DATA = {
     {
       "title": "Año Cero: El Nacimiento De Cristo",
       "time": "20:30",
-      "rating": 7.8,
+      "rating": 7.7,
       "poster": "https://image.tmdb.org/t/p/w342/lvjc7XyWjtoQS5voetpbJc5SDWq.jpg",
       "summary": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
       "genres": [
@@ -259,44 +144,8 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Jumanji: Mundo Abierto",
-      "time": "17:10",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ]
-    },
-    {
-      "title": "Jumanji: Mundo Abierto",
-      "time": "18:20",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ]
-    },
-    {
-      "title": "Jumanji: Mundo Abierto",
-      "time": "19:50",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ]
-    },
-    {
-      "title": "Jumanji: Mundo Abierto",
       "time": "21:00",
-      "rating": 7.8,
+      "rating": 6.9,
       "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
       "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
       "genres": [
@@ -308,7 +157,7 @@ export const MOVIE_DATA = {
     {
       "title": "Jumanji: Mundo Abierto",
       "time": "22:30",
-      "rating": 7.8,
+      "rating": 6.9,
       "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
       "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
       "genres": [
@@ -318,34 +167,10 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
-      "time": "18:30",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
-      "time": "19:00",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
+      "title": "Vengadores: Doomsday (infinity Vision)",
       "time": "20:15",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -354,10 +179,10 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
+      "title": "Vengadores: Doomsday (infinity Vision)",
       "time": "21:50",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -366,22 +191,10 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
+      "title": "Vengadores: Doomsday (infinity Vision)",
       "time": "22:15",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "18:00",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -392,8 +205,8 @@ export const MOVIE_DATA = {
     {
       "title": "Vengadores: Doomsday",
       "time": "21:20",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -404,8 +217,8 @@ export const MOVIE_DATA = {
     {
       "title": "Vengadores: Doomsday",
       "time": "21:50",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -415,111 +228,32 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Dune: Parte Tres",
-      "time": "17:20",
-      "rating": 5.5,
-      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Dune: Parte Tres",
-      "time": "18:50",
-      "rating": 5.5,
-      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Dune: Parte Tres",
-      "time": "20:00",
-      "rating": 5.5,
-      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-      "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Dune: Parte Tres",
       "time": "22:00",
-      "rating": 5.5,
+      "rating": 7.4,
       "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
       "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "18:10",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
+        "Drama",
+        "Acción"
       ]
     },
     {
       "title": "Puedes Verlo Todo",
       "time": "20:40",
-      "rating": 8.6,
+      "rating": 8.2,
       "poster": "https://image.tmdb.org/t/p/w342/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
       "summary": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
       "genres": [
         "Documental"
-      ]
-    },
-    {
-      "title": "Club Kid",
-      "time": "19:10",
-      "rating": 7.9,
-      "poster": "https://image.tmdb.org/t/p/w342/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-      "summary": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-      "genres": [
-        "Comedia",
-        "Drama"
       ]
     }
   ],
   "Cine Yelmo Premium Alisios": [
     {
       "title": "Jumanji: Mundo Abierto",
-      "time": "18:30",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ]
-    },
-    {
-      "title": "Jumanji: Mundo Abierto",
-      "time": "19:40",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ]
-    },
-    {
-      "title": "Jumanji: Mundo Abierto",
       "time": "21:05",
-      "rating": 7.8,
+      "rating": 6.9,
       "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
       "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
       "genres": [
@@ -531,7 +265,7 @@ export const MOVIE_DATA = {
     {
       "title": "Jumanji: Mundo Abierto",
       "time": "22:30",
-      "rating": 7.8,
+      "rating": 6.9,
       "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
       "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
       "genres": [
@@ -542,33 +276,9 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Vengadores: Doomsday",
-      "time": "17:15",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "18:00",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
       "time": "20:20",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -579,8 +289,8 @@ export const MOVIE_DATA = {
     {
       "title": "Vengadores: Doomsday",
       "time": "21:15",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -589,10 +299,10 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
-      "time": "18:25",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "title": "Vengadores: Doomsday",
+      "time": "22:45",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -601,10 +311,10 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Vengadores: Doomsday (Infinity Vision)",
+      "title": "Vengadores: Doomsday (infinity Vision)",
       "time": "21:45",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "rating": 6.5,
+      "poster": "https://image.tmdb.org/t/p/w342/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
       "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "genres": [
         "Ciencia ficción",
@@ -614,70 +324,38 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Dune: Parte Tres",
-      "time": "19:10",
-      "rating": 5.5,
+      "time": "21:30",
+      "rating": 7.4,
       "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
       "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
-        "Aventura"
+        "Drama",
+        "Acción"
       ]
     },
     {
       "title": "Dune: Parte Tres",
       "time": "22:20",
-      "rating": 5.5,
+      "rating": 7.4,
       "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
       "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
-        "Aventura"
+        "Drama",
+        "Acción"
       ]
     },
     {
       "title": "Dune: Parte Tres",
       "time": "22:35",
-      "rating": 5.5,
+      "rating": 7.4,
       "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
       "summary": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "17:35",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Hechizo: Bienvenidos A Hexe",
-      "time": "19:55",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Ahora Los Suegros Son Ellos",
-      "time": "20:05",
-      "rating": 7.1,
-      "poster": "https://image.tmdb.org/t/p/w342/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "summary": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "genres": [
-        "Comedia",
-        "Romance"
+        "Drama",
+        "Acción"
       ]
     }
   ],
@@ -695,66 +373,6 @@ export const MOVIE_DATA = {
       ]
     },
     {
-      "title": "Hechizo  Bienvenidos A Hexe",
-      "time": "18:00",
-      "rating": 5.7,
-      "poster": "https://image.tmdb.org/t/p/w342/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "summary": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "17:30",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "18:15",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "19:00",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
-      "title": "Vengadores: Doomsday",
-      "time": "19:45",
-      "rating": 6.8,
-      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-      "summary": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ]
-    },
-    {
       "title": "Vengadores: Doomsday",
       "time": "21:00",
       "rating": 6.8,
@@ -825,18 +443,6 @@ export const MOVIE_DATA = {
     },
     {
       "title": "Jumanji Mundo Abierto",
-      "time": "18:20",
-      "rating": 8.1,
-      "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-      "summary": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ]
-    },
-    {
-      "title": "Jumanji Mundo Abierto",
       "time": "20:00",
       "rating": 8.1,
       "poster": "https://image.tmdb.org/t/p/w342/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
@@ -869,17 +475,6 @@ export const MOVIE_DATA = {
         "Aventura",
         "Comedia",
         "Fantasía"
-      ]
-    },
-    {
-      "title": "Año Cero El Nacimiento De Cristo",
-      "time": "18:10",
-      "rating": 7.8,
-      "poster": "https://image.tmdb.org/t/p/w342/lvjc7XyWjtoQS5voetpbJc5SDWq.jpg",
-      "summary": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
-      "genres": [
-        "Drama",
-        "Suspense"
       ]
     },
     {
@@ -916,14 +511,6 @@ export const MOVIE_DATA = {
         "Comedia",
         "Romance"
       ]
-    },
-    {
-      "title": "Bts World Tour 'Arirang' In Jakarta: Live Viewing (Directo)",
-      "time": "11:45",
-      "rating": 0,
-      "poster": null,
-      "summary": "Concierto en directo en Jakarta.\r\nTermina el año con un final espectacular: BTS LIVE en el cine.\r\n\r\nEl viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande.\r\n\r\nÚnete a BTS en la gran final de fin de año en Yakarta en diciembre y disfruta de las impresionantes presentaciones y la energía electrizante de la gira de estadios de BTS.\r\n\r\nNo te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.\r\n\r\n\r\nNo te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.",
-      "genres": []
     },
     {
       "title": "Charlie El Superperro",
@@ -1235,12 +822,12 @@ export const MOVIE_DATA = {
   ]
 };
 export const CINEMA_UPDATED_AT = {
-  "Cine Yelmo Vecindario": "2026-12-29",
-  "Cine Yelmo Las Arenas": "2026-12-29",
-  "Cine Yelmo Premium Alisios": "2026-12-29",
-  "Artesiete Las Terrazas": "2026-12-29",
-  "Ocine Premium Siete Palmas": "2026-12-29"
+  "Cine Yelmo Vecindario": "2026-12-30",
+  "Cine Yelmo Las Arenas": "2026-12-30",
+  "Cine Yelmo Premium Alisios": "2026-12-30",
+  "Artesiete Las Terrazas": "2026-12-30",
+  "Ocine Premium Siete Palmas": "2026-12-30"
 };
 export const movieData = MOVIE_DATA;
 export const cinemas = Object.keys(MOVIE_DATA);
-export const LAST_UPDATED = "2026-12-29";
+export const LAST_UPDATED = "2026-12-30";
