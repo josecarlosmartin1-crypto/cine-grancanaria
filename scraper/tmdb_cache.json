@@ -3575,5 +3575,41 @@
     "poster": null,
     "summary": "Concierto en directo en Jakarta.\r\nTermina el año con un final espectacular: BTS LIVE en el cine.\r\n\r\nEl viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande.\r\n\r\nÚnete a BTS en la gran final de fin de año en Yakarta en diciembre y disfruta de las impresionantes presentaciones y la energía electrizante de la gira de estadios de BTS.\r\n\r\nNo te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.\r\n\r\n\r\nNo te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.",
     "genres": []
+  },
+  "Angry Birds 3: La Pelicula": {
+    "rating": 7.1,
+    "poster": "https://image.tmdb.org/t/p/w342/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+    "summary": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Comedia"
+    ]
+  },
+  "Perfectos Conocidos": {
+    "rating": 0.0,
+    "poster": "https://image.tmdb.org/t/p/w342/hSjidwka95sEJrNGU3MzaSAOMAc.jpg",
+    "summary": "Ana y Antonio viajan a Canarias para disfrutar de una celebración con la familia de ella al completo. Todo resulta idílico hasta que un volcán muy cercano erupciona y todos piensan que van a morir, detonando un explosivo juego de dominó que hará brotar todo tipo de secretos.",
+    "genres": [
+      "Comedia"
+    ]
+  },
+  "Vaya Tropa": {
+    "rating": 0.0,
+    "poster": "https://image.tmdb.org/t/p/w342/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
+    "summary": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: “No hay niños malos, solo niños que no se han cruzado en mi camino”. Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo.",
+    "genres": [
+      "Comedia"
+    ]
+  },
+  "Angry Birds 3: La Película": {
+    "rating": 7.1,
+    "poster": "https://image.tmdb.org/t/p/w342/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+    "summary": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Comedia"
+    ]
   }
 }
